@@ -1,0 +1,362 @@
+
+/* 1. BARCHA ELEMENTLAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. ASOSIY SAHIFA */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    color: #14213d;
+    line-height: 1.6;
+}
+
+/* 3. UMUMIY KONTEYNER */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* 4. YUQORI MENYU */
+.site-header {
+    background-color: #101c35;
+    padding: 20px;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+/* LOGO */
+.logo {
+    color: #ffc107;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* MENYU */
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.main-nav a:hover {
+    color: #ffc107;
+}
+
+/* 5. BO'LIMLAR */
+.content-section {
+    padding: 40px 0;
+}
+
+.info-section {
+    padding: 25px 0;
+}
+
+/* SARLAVHALAR */
+.section-title {
+    color: #101c35;
+    margin-bottom: 20px;
+}
+
+/* 6. AVTOMOBILLAR */
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.car-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.car-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.car-body {
+    padding: 20px;
+}
+
+.car-tag {
+    background-color: #ffc107;
+    color: #101c35;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.car-title {
+    margin: 10px 0;
+}
+
+.car-text {
+    color: gray;
+    margin-bottom: 15px;
+}
+
+/* IJARAGA OLISH TUGMASI */
+.car-link {
+    background-color: #ffc107;
+    color: #101c35;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.car-link:hover {
+    background-color: #101c35;
+    color: white;
+}
+
+/* 7. TUNGI REJIM TUGMASI */
+#rejim-tugmasi {
+    background-color: #f1c746;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* 8. IJARA HISOBLASH */
+#ijara {
+    background-color: white;
+    padding: 25px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+#ijara h2,
+#ijara h3 {
+    margin-bottom: 15px;
+}
+
+#tanlangan-avto {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+#ijara-kunlari {
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+    max-width: 250px;
+}
+
+#hisob-natija {
+    margin-top: 15px;
+    color: blue;
+    font-weight: bold;
+}
+
+/* 9. BUYURTMA FORMASI */
+#buyurtma-forma {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+    margin-top: 25px;
+}
+
+#buyurtma-forma input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#buyurtma-forma button {
+    background-color: #101c35;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+#buyurtma-forma button:hover {
+    background-color: #ffc107;
+    color: #101c35;
+}
+
+#buyurtma-forma button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+#xabar {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* 10. BUYURTMALAR JADVALI */
+.buyurtmalar-jadvali {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* JADVAL */
+.buyurtmalar-jadvali table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    table-layout: auto;
+    background-color: white;
+}
+
+/* JADVAL KATAKLARI */
+.buyurtmalar-jadvali th,
+.buyurtmalar-jadvali td {
+    padding: 14px 12px;
+    border: 1px solid #d5dbe5;
+    text-align: left;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+
+/* JADVAL SARLAVHASI */
+.buyurtmalar-jadvali th {
+    background-color: #101c35;
+    color: white;
+    font-weight: bold;
+}
+
+/* JADVAL QATORLARI */
+.buyurtmalar-jadvali tbody tr:nth-child(even) {
+    background-color: #f1f4f9;
+}
+
+.buyurtmalar-jadvali tbody tr:hover {
+    background-color: #e2eaf5;
+}
+
+/* 11. TUNGI REJIM */
+body.dark-mode {
+    background-color: #111827;
+    color: white;
+}
+
+body.dark-mode .site-header {
+    background-color: #080e1c;
+}
+
+body.dark-mode .section-title {
+    color: white;
+}
+
+body.dark-mode .car-card,
+body.dark-mode #ijara {
+    background-color: #25334d;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .car-title,
+body.dark-mode .car-text {
+    color: white;
+}
+
+body.dark-mode #hisob-natija {
+    color: #7db5ff;
+}
+
+body.dark-mode #ijara-kunlari,
+body.dark-mode #buyurtma-forma input {
+    background-color: #1e293b;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .buyurtmalar-jadvali table {
+    background-color: #1e293b;
+}
+
+body.dark-mode .buyurtmalar-jadvali td {
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .buyurtmalar-jadvali tbody tr:nth-child(even) {
+    background-color: #273449;
+}
+
+body.dark-mode .buyurtmalar-jadvali tbody tr:hover {
+    background-color: #334155;
+}
+
+/* 12. PASTKI QISM */
+footer {
+    background-color: #101c35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* 13. PLANSНET UCHUN */
+@media (max-width: 1000px) {
+
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header-inner {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* 14. TELEFON UCHUN */
+@media (max-width: 768px) {
+
+    .header-inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .main-nav {
+        justify-content: center;
+    }
+
+    .buyurtmalar-jadvali {
+        overflow-x: auto;   
+    }
+
+    #ijara {
+        padding: 15px;
+    }
+
+}
